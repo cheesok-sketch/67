@@ -1,5 +1,5 @@
 {
-    "name": "6+7",
+    "name": "6+7 - Copy",
     "description": "",
     "dependencies": {
         "core": "*",
@@ -7,7 +7,9 @@
         "microphone": "*",
         "radio-broadcast": "*",
         "audio-recording": "*",
-        "datalogger": "*"
+        "datalogger": "*",
+        "Sound Level in decibels (dB)": "github:microbit-foundation/pxt-sound-level-db#v0.1.13",
+        "gamerbit": "github:sparkfun/pxt-gamer-bit#v0.0.9"
     },
     "files": [
         "main.blocks",
